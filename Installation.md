@@ -16,7 +16,7 @@ This guide is for total beginners who know nothing about Raspberry Pi. To build 
 ## Quick Install
 If you have experience with the Raspberry Pi or bash, you can skip the BS and follow these instructions on a **Raspbian Buster**:
 1. As usual be sure to update the pi with `sudo apt update`
-1. Install Apache2. The command is `sudo apt install apache2 -y`. Then install packages for PHP with `php libapache2-mod-php -y`.
+1. Install Apache2. The command is `sudo apt install apache2 -y`. Then install packages for PHP with `sudo apt install php libapache2-mod-php -y`.
 2. Install mySQL. The command is `sudo apt install mariadb-server`. Be sure to secure your installation with `mysql_secure_installation`
 3. Install Node.js. You can do so by first retrieving the install package via `wget https://nodejs.org/dist/v14.15.1/node-v14.15.1-linux-armv7l.tar.xz `. Extract the package with `tar -xvf node-v14.15.1-linux-armv7l.tar.xz`. Navigate into the folder and copy the content as `sudo` into `/usr/local`.
 *Note:* you can test if its installed with `node -v`
