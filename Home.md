@@ -18,7 +18,7 @@ Startec REGISTRO is an easy-access open-source system for COVID-19 contact traci
 * [Installation](https://github.com/startec-official/registro-raspi-scanner/wiki/Installation#installing-the-system)
   * [Full Guide](https://hackaday.io/project/176352/instructions)
   * [Quick Install](https://github.com/startec-official/registro-raspi-scanner/wiki/Installation#quick-install)
-* [System Implementation](#)
+* [System Implementation](https://github.com/startec-official/registro-raspi-scanner/wiki/System-Implementation)
 * Development
   * [Server Development](https://github.com/startec-official/registro-raspi-server#development)
   * [Scanner Development](https://github.com/startec-official/registro-raspi-scanner#development)
@@ -53,7 +53,7 @@ We are also thinking of provisioning kits for buyers who want the same parts we 
 ### If you're the Kiosk Operator
 Be sure to have a functional Device Kiosk. If you don't have one yet, you can [create your own](https://hackaday.io/project/176352/instructions). 
 
-A device needs a key before you can use it. Check [this page](#) for all the info and an explanation about the keys.
+A device needs a key before you can use it. Check [this page](https://github.com/startec-official/registro-raspi-scanner/wiki/System-Implementation#if-you-are-part-of-a-system) for all the info and an explanation about the keys.
 
 When you're ready to go, be guided by the following:
 
@@ -70,20 +70,19 @@ When you're ready to go, be guided by the following:
 Having problems? Check the [Common Issues](#) page for a possible solution.
 <Create Common Issues Page>
 ### If you're System Administrator
-Refer to the [Key Distribution Page](#) for all the information
-<Create License Distribution Page>
+Refer to the [Key Distribution Page](https://github.com/startec-official/registro-raspi-scanner/wiki/System-Implementation#first-things-first) for all the information
 
 ## How do we get the data?
-You will need a [private key](#) that corresponds to your [system implementation](#). Once you have the key you will need to personally go the facility hosting the device. 
+You will need a [private key](https://github.com/startec-official/registro-raspi-scanner/wiki/System-Implementation#key-designations) that corresponds to your [system implementation](https://github.com/startec-official/registro-raspi-scanner/wiki/System-Implementation#if-you-are-part-of-a-system). Once you have the key you will need to personally go the facility hosting the device. 
 
 Once you're there, you can do two things:
 
 ### Copy from the Device itself
-1. Plug in a flash drive with the key, a keyboard and a mouse will also be needed. Open the the STARTEC REGISTRO web page by typing `localhost` in the browser url header. Click on the `Admin` link.
+1. Plug in a flash drive with the key, a keyboard and a mouse will also be needed. Open the the STARTEC REGISTRO web page by typing `localhost` in the browser URL header. Click on the `Admin` link.
 2. Under the `Download Data Section` click on the switch to download the decrypted data. You will see a button to upload the key.
 3. After setting the key file location in the dialog, you can click on set key which will enable the download button.
 4. You can click on this button to start decryption. Choose to save the file when the dialog appears.
-5. Copy the file from the `Downloads` folder into your flashdrive and eject.
+5. Copy the file from the `Downloads` folder into your USB flash-drive and eject.
 
 ### Copy from a remote computer
 1. Connect on the same network as your device
