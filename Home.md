@@ -10,17 +10,18 @@ Startec REGISTRO is an easy-access open-source system for COVID-19 contact traci
 <insert links later when page created>
 
 * The STARTEC REGISTRO System
-  * [How does it work?](#)
-  * [How do we use it?](#)
-  * [What makes it different?](#)
-* [Installation](#)
+  * [How does it work?](https://github.com/startec-official/registro-raspi-scanner/wiki#how-does-it-work)
+  * [How do we use it?](https://github.com/startec-official/registro-raspi-scanner/wiki#how-do-we-use-it)
+  * [How do we get the data?](https://github.com/startec-official/registro-raspi-scanner/wiki#how-do-we-get-the-data)
+  * [What makes REGISTRO different?](https://github.com/startec-official/registro-raspi-scanner/wiki#what-makes-it-different)
+* [Installation](https://github.com/startec-official/registro-raspi-scanner/wiki/Installation#installing-the-system)
   * [Full Guide](https://hackaday.io/project/176352/instructions)
-  * [Quick Install](#)
+  * [Quick Install](https://github.com/startec-official/registro-raspi-scanner/wiki/Installation#quick-install)
 * Components and Development
   * [Server Development](https://github.com/startec-official/registro-raspi-server#development)
   * [Scanner Development](https://github.com/startec-official/registro-raspi-scanner#development)
   * [PWA Development](https://github.com/startec-official/registro-pwa#development)
-* Social Links and Updates
+* [Social Links and Updates](https://github.com/startec-official/registro-raspi-scanner/wiki#social-links-and-updates)
 
 ## How does it Work?
 
@@ -28,7 +29,9 @@ The system works by requiring customers of these establishments to generate a QR
 
 ## How do we use it?
 ### If you're a customer
-1. Use/Download the [REGISTRO Web App](https://startec-official.github.io/registro-pwa) to generate your QR (you will be automatically brought to your QR code after registration)
+1. Use/Download the [REGISTRO Web App](https://startec-official.github.io/registro-pwa) on your smartphone to generate your QR (you will be automatically brought to your QR code after registration). *Note:* Some features may need you to update your browser to be able to use it. So far we recommend using the following browsers:
+  * Google Chrome
+  * Samsung Internet
 2. If you're already registered, click `Continue` and open the app and click on your name in the users page. After that, tap `Use`
 3. Go to the Kiosk operator to have your data scanned
 4. You will then be asked to verify the info in the screen
@@ -54,8 +57,27 @@ When you're ready to go, be guided by the following:
 Having problems? Check the [Common Issues](#) page for a possible solution.
 <Create Common Issues Page>
 ### If you're System Administrator
-Refer to the [License Distribution Page](#) for all the information
+Refer to the [Key Distribution Page](#) for all the information
 <Create License Distribution Page>
+
+## How do we get the data?
+You will need a [private key](#) that corresponds to your [system implementation](#). Once you have the key you will need to personally go the facility hosting the device. 
+
+Once you're there, you can do two things:
+
+### Copy from the Device itself
+1. Plug in a flash drive with the key, a keyboard and a mouse will also be needed. Open the the STARTEC REGISTRO web page by typing `localhost` in the browser url header. Click on the `Admin` link.
+2. Under the `Download Data Section` click on the switch to download the decrypted data. You will see a button to upload the key.
+3. After setting the key file location in the dialog, you can click on set key which will enable the download button.
+4. You can click on this button to start decryption. Choose to save the file when the dialog appears.
+5. Copy the file from the `Downloads` folder into your flashdrive and eject.
+
+### Copy from a remote computer
+1. Connect on the same network as your device
+2. Determine the IP address on your device.The One-click button feature is still pending. In the meantime you can use [Angry IP Scanner](https://angryip.org/download/) to scan the network for a device with a host name of 'raspberrypi.' 
+3.Enter that IP address on your browser URL header. You will be navigated to a similiar page on what you'd see on your device. Click on the `Admin` link.
+4. You can then do the steps 2-4 from the previous section and retrieve your file.
+
 ## What makes it different?
 ### Qr Code Generation
 
