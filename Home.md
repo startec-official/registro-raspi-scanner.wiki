@@ -4,7 +4,7 @@
 
 ## What is STARTEC REGISTRO
 
-Startec REGISTRO is an easy-access open-source system for COVID-19 contact tracing for small and medium-sized establishments and organizations.
+Startec REGISTRO is an easy-access open-source system for COVID-19 contact tracing for small and medium-sized establishments and organizations. Our system is dedicated to collecting data for contact tracers.
 
 ## Table of Contents
 <insert links later when page created>
