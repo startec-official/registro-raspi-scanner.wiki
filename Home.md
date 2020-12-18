@@ -13,6 +13,7 @@ Startec REGISTRO is an easy-access open-source system for COVID-19 contact traci
   * [How does it work?](https://github.com/startec-official/registro-raspi-scanner/wiki#how-does-it-work)
   * [Where can I get it?](https://github.com/startec-official/registro-raspi-scanner/wiki#where-can-i-get-it)
   * [How do we use it?](https://github.com/startec-official/registro-raspi-scanner/wiki#how-do-we-use-it)
+  * [Can I run it on my phone?](https://github.com/startec-official/registro-raspi-scanner/wiki#can-i-run-it-on-my-phone)
   * [How do we get the data?](https://github.com/startec-official/registro-raspi-scanner/wiki#how-do-we-get-the-data)
   * [What makes REGISTRO different?](https://github.com/startec-official/registro-raspi-scanner/wiki#what-makes-it-different)
 * [Installation](https://github.com/startec-official/registro-raspi-scanner/wiki/Installation#installing-the-system)
@@ -71,6 +72,24 @@ Having problems? Check the [Common Issues](#) page for a possible solution.
 <Create Common Issues Page>
 ### If you're System Administrator
 Refer to the [Key Distribution Page](https://github.com/startec-official/registro-raspi-scanner/wiki/System-Implementation#first-things-first) for all the information
+
+## Can I run it on my phone?
+
+Yes! The QR generator app was designed cross-platform mobile first! Our app is something called a PWA. Its a fast lightweight cross-platform web application.
+
+Despite its amazing promise however, it's relatively new and will require relatively new browsers on mobile devices. To make use of all features, please ensure you update your browser to the latest version. After updating though, you won't need to worry about storage. You'll even be able to install the app so you it can work without internet (and yes, in full offline mode).
+
+The following browsers are known to have almost full support for our app:
+* Google Chrome
+* Samsung Internet
+
+This app makes use of the following additional features:
+* IndexedDB
+* PWA A2HS
+
+To check if your browser meets all the requirements, you can use this [tool](caniuse.com) and type in the above two items.
+
+**TIP:** You get a person's version of the app when they send you an app. *wink*
 
 ## How do we get the data?
 You will need a [private key](https://github.com/startec-official/registro-raspi-scanner/wiki/System-Implementation#key-designations) that corresponds to your [system implementation](https://github.com/startec-official/registro-raspi-scanner/wiki/System-Implementation#if-you-are-part-of-a-system). Once you have the key you will need to personally go the facility hosting the device. 
