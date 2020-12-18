@@ -37,6 +37,26 @@ If you are part of a system, let's say for example that your LGU implements this
 ### Generating a Key Pair
 To generate a key pair, go to the admin page on your device by clicking on the `Admin` link in the home screen. Once there, scroll down and press the button that says generate key and wait until the loading is over. you can find the new keys inside the `keys` folder  (`new_keys` is for the second time someone generates a key. Use the one inside `keys`) inside the server folder. For a typical installation, the server folder is `~/server/registro-raspi-server`.
 
+## Testing your New Device
+
+To test your device, open a terminal (the black and blue icon on the taskbar above), and type and enter each line of the following:
+```bash
+cd ~/server/registro-raspi-server
+npm install
+npm start
+```
+**NOTE:** if you have the server in a different location, replace the first line with `cd ~/<your-server-location>`
+
+Afterwards, open your browser and go `http://localhost`. Connect your scanner to any USB port on the device.
+
+Go to your phone and visit this website: http://startec-official.github.io/registro-pwa. Continue from there to generate your QR code.
+
+Make sure the box is highlighted on your device. If not, click/tap on it.
+
+Aim the scanner and press the button. You should see the box filling up with letters.
+
+On the next screen, verify the info and press `Correct`. If it shows you can proceed, you're device is now running!!
+
 ## Caring for your Keys
 To maximize the security of your system we recommend you do the following:
 1. move the private key (`private.pem` file) to a secure location IMMEDIATELY. Delete the copy you have in your device.
