@@ -11,13 +11,15 @@ Startec REGISTRO is an easy-access open-source system for COVID-19 contact traci
 
 * The STARTEC REGISTRO System
   * [How does it work?](https://github.com/startec-official/registro-raspi-scanner/wiki#how-does-it-work)
+  * [Where can I get it?](https://github.com/startec-official/registro-raspi-scanner/wiki#where-can-i-get-it)
   * [How do we use it?](https://github.com/startec-official/registro-raspi-scanner/wiki#how-do-we-use-it)
   * [How do we get the data?](https://github.com/startec-official/registro-raspi-scanner/wiki#how-do-we-get-the-data)
   * [What makes REGISTRO different?](https://github.com/startec-official/registro-raspi-scanner/wiki#what-makes-it-different)
 * [Installation](https://github.com/startec-official/registro-raspi-scanner/wiki/Installation#installing-the-system)
   * [Full Guide](https://hackaday.io/project/176352/instructions)
   * [Quick Install](https://github.com/startec-official/registro-raspi-scanner/wiki/Installation#quick-install)
-* Components and Development
+* [System Implementation](#)
+* Development
   * [Server Development](https://github.com/startec-official/registro-raspi-server#development)
   * [Scanner Development](https://github.com/startec-official/registro-raspi-scanner#development)
   * [PWA Development](https://github.com/startec-official/registro-pwa#development)
@@ -26,6 +28,17 @@ Startec REGISTRO is an easy-access open-source system for COVID-19 contact traci
 ## How does it Work?
 
 The system works by requiring customers of these establishments to generate a QR code containing their contact information through a lightweight cross-platform downloadable mobile application (a.k.a Progressive Web App). They are then asked to present QR code to be scanned at a kiosk for storage in a database before being allowed to enter.
+
+## Where can I get it?
+### Make your Own Device
+Our system is completely Open Source!! You can make your own right now. Please see our project page on [Hackaday](https://hackaday.io/project/176352/instructions) for the details.
+
+### Purchase Options
+We are currently working on a plug-and-play SD card for the device. This SD card will include the Raspberry Pi image (basically all of the software) ready for use once you put it in your Raspberry Pi.
+
+This image will be available for download in the near future.
+
+We are also thinking of provisioning kits for buyers who want the same parts we use. Stay tuned for when that can become available!
 
 ## How do we use it?
 ### If you're a customer
@@ -74,8 +87,8 @@ Once you're there, you can do two things:
 
 ### Copy from a remote computer
 1. Connect on the same network as your device
-2. Determine the IP address on your device.The One-click button feature is still pending. In the meantime you can use [Angry IP Scanner](https://angryip.org/download/) to scan the network for a device with a host name of 'raspberrypi.' 
-3.Enter that IP address on your browser URL header. You will be navigated to a similiar page on what you'd see on your device. Click on the `Admin` link.
+2. Determine the IP address on your device.The One-click button feature is still pending. In the meantime you can use [Angry IP Scanner](https://angryip.org/download/) to scan the network for a device with a host name of `raspberrypi` or `raspberry.local`.
+3. Enter that IP address on your browser URL header. You will be navigated to a similiar page on what you'd see on your device. Click on the `Admin` link.
 4. You can then do the steps 2-4 from the previous section and retrieve your file.
 
 ## What makes it different?
@@ -89,6 +102,13 @@ Once you're there, you can do two things:
 
 * Customer data is encrypted in the database and can only be retrieved through authentication by a governing body or authority.
 * Ensures data is only accessible for the exclusive use of contact tracing.
+
+## Contributions
+### Pull Requests
+To better integrate contributors to our design process, we'd like to meet you first. Please feel free to drop us an email and we can set up a chat. Contact Us through [startec.innovations@gmail.com](mailto:startec.innovations@gmail.com)
+
+### Forking the Repository
+Since this project is under the MIT License, please feel free to fork the repository for your own development purposes. For full information, see the `LICENSE` file in any of our repos for Registro.
 
 ## Social Links and Updates
 
