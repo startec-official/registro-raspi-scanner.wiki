@@ -37,7 +37,7 @@ APP_NAME = 'registro'
 9. The system is now installed.
 
 ### Heads Up!
-If this is the first time you're opening the device, chances are you won't have a key to use to encrypt the data you collect. This key is a MUST for otherwise the Kiosk code won't function. To learn how to get a key or generate one, refer to this [page](#)
+If this is the first time you're opening the device, chances are you won't have a key to use to encrypt the data you collect. This key is a MUST for otherwise the Kiosk code won't function. To learn how to get a key or generate one, refer to this [page](https://github.com/startec-official/registro-raspi-scanner/wiki/System-Implementation#if-you-are-part-of-a-system)
 
 ## Purchase Options
 We're currently working on some purchase options to relieve you of the hassle. Expect to find plug-and-play SD cards for sale in the future.
