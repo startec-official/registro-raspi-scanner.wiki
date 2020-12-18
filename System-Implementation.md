@@ -29,6 +29,11 @@ In a typical Registro system, the administrator (or system implementer) generate
 
 That's basically it. Note that a device can only belong to one system because it can only hold one public key.
 
+## If you are part of a System
+If you are part of a system, let's say for example that your LGU implements this system, ask for a copy of the public key. The public key is a file named `public.pem`*. In your device (or all of your devices), copy-paste it inside the `keys` folder of the folder containing your server files. This is typically in `~/server/registro-raspi-server`. Once its there, you can now run your server and start using the device!
+
+**Note: ** If they gave you a key with a different filename, simply rename this file to `public` so the file inside your `keys` folder is `public.pem`. The file is in PEM format. If it has a different file extension, it's most likely the wrong file!
+
 ### Generating a Key Pair
 To generate a key pair, go to the admin page on your device by clicking on the `Admin` link in the home screen. Once there, scroll down and press the button that says generate key and wait until the loading is over. you can find the new keys inside the `keys` folder  (`new_keys` is for the second time someone generates a key. Use the one inside `keys`) inside the server folder. For a typical installation, the server folder is `~/server/registro-raspi-server`.
 
