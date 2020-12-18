@@ -3,7 +3,7 @@ this page contains everything you need to know to implement a REGISTRO system!
 # First things First
 
 Make sure you have the following ready:
-1. **A device Kiosk with installed software.** If you don't have one yet, you can see our a [section in our main page](#) about how to get one.
+1. **A device Kiosk with installed software.** If you don't have one yet, you can see our a [section in our main page](https://github.com/startec-official/registro-raspi-scanner/wiki#where-can-i-get-it) about how to get one.
 2. **A Smartphone** with decent internet connection. The connection is for updating your browser or downloading a recommended one just in case.
 3. **A Working Updated Browser.** We recommend using Chrome or Samsung Internet since it's already widely available. Unfortunately, Opera, Brave, and other light browsers don't support some of the features of our app.
 
