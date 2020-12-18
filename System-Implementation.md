@@ -13,8 +13,8 @@ Make sure you have the following ready:
 Our system uses the RSA encryption scheme to encrypt your data. What is RSA you might ask?
 
 In a very basic (and over-simplified) way of putting it, RSA is an encryption scheme requiring two keys: 
-* the **public key**, is released to the devices and is used to encrypt the information
-* the **private key** is used to decrypt the information.
+* the **public key**, is released to the devices and is used to encrypt the data
+* the **private key** is used to decrypt the data.
 
 If you want to learn more about RSA, there's a great video you can check out [here](https://www.youtube.com/watch?v=wXB-V_Keiu8).
 
@@ -25,7 +25,7 @@ Think of it as many padlocks with one shiny key. Anyone with a padlock can lock 
 
 ## A Typical Registro System
 
-In a typical Registro system, the administrator (or system implementer) generates a key pair. He/she keeps the private key while all the devices that will save the data will keep the public key. A 'System' involves many devices with one public key that encrypts and saves information generated from customer QR codes, and an administrator with the private key to decrypt all of the saved data when needed.
+In a typical Registro system, the administrator (or system implementer) generates a key pair. He/she keeps the private key while all the devices that will save the data will keep the public key. A 'System' involves many devices with one public key that encrypts and saves data generated from customer QR codes, and an administrator with the private key to decrypt all of the saved data when needed.
 
 That's basically it. Note that a device can only belong to one system because it can only hold one public key.
 
