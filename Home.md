@@ -82,6 +82,7 @@ Despite its amazing promise however, it's relatively new and will require relati
 The following browsers are known to have almost full support for our app:
 * Google Chrome
 * Samsung Internet
+* Safari
 
 This app makes use of the following additional features:
 * IndexedDB
@@ -105,7 +106,7 @@ Once you're there, you can do two things:
 
 ### Copy from a remote computer
 1. Connect on the same network as your device
-2. Determine the IP address on your device.The One-click button feature is still pending. In the meantime you can use [Angry IP Scanner](https://angryip.org/download/) to scan the network for a device with a host name of `raspberrypi` or `raspberry.local`.
+2. Go to `Admin` with the link and tap the 'Get IP Address' button under the Remote Access Section.
 3. Enter that IP address on your browser URL header. You will be navigated to a similiar page on what you'd see on your device. Click on the `Admin` link.
 4. You can then do the steps 2-4 from the previous section and retrieve your file.
 
@@ -121,12 +122,16 @@ Once you're there, you can do two things:
 * Customer data is encrypted in the database and can only be retrieved through authentication by a governing body or authority.
 * Ensures data is only accessible for the exclusive use of contact tracing.
 
+### An all-new Print Feature!
+* Users will be able to connect their device to a printer and automatically print a QR ID with their details by a simple click of the scan button. This is for the benefit of those who don't have access to the Registro PWA.
+* They will be asked to input their information either through an encoder or through a borrowed phone for their QR to be generated for printing. 
+
 ## Contributions
 ### Pull Requests
 To better integrate contributors to our design process, we'd like to meet you first. Please feel free to drop us an email and we can set up a chat. Contact Us through [startec.innovations@gmail.com](mailto:startec.innovations@gmail.com)
 
 ### Forking the Repository
-Since this project is under the MIT License, please feel free to fork the repository for your own development purposes. For full information, see the `LICENSE` file in any of our repos for Registro.
+Since this project is under the BSD License, please feel free to fork the repository for your own development purposes. For full information, see the `LICENSE` file in any of our repos for Registro.
 
 ## Social Links and Updates
 
