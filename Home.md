@@ -29,6 +29,12 @@ Startec REGISTRO is an easy-access open-source system for COVID-19 contact traci
 ## How does it Work?
 
 The system works by requiring customers of these establishments to generate a QR code containing their contact information through a lightweight cross-platform downloadable mobile application (a.k.a Progressive Web App). They are then asked to present QR code to be scanned at a kiosk for storage in a database before being allowed to enter.
+Customers who do not own a phone can be asked to borrow a mobile device for registration and have their ID instantly printed.
+
+In effect, there are two components to this device:
+1. The **[QR Code Generator Web App](https://startec-official.github.io/registro-pwa)** for customers to generate the QR Code
+2. The **Device Kiosk**, for scanning and storing the information. This one also contains some useful tools for handling data.
+3. A **Printer** (*optional*) for automatically printing an QR ID from the QR code. You can learn about this feature [here](*).
 
 ## Where can I get it?
 ### Make your Own Device
